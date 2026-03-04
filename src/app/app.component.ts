@@ -6,8 +6,8 @@ import { InvestmentResultsComponent } from "./investment-results/investment-resu
 
 @Component({
   selector: 'app-root',
-  imports: [HeaderComponent, UserInputComponent, InvestmentResultsComponent],
-  standalone: true,
+  //imports: [HeaderComponent, UserInputComponent, InvestmentResultsComponent],
+  //standalone: true,
   templateUrl: './app.component.html',
 })
 export class AppComponent {
